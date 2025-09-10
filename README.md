@@ -16,5 +16,5 @@ The goal of this archive is to make it easy for learners to:
 - Use the files as a foundation for their own practice  
 
 ---
-
-📺 You can watch the full playlist on YouTube: *Learning JavaScript in Persian*  
+  
+📺 [Watch the full playlist on YouTube](https://www.youtube.com/playlist?list=YOUR_PLAYLIST_ID)

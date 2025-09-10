@@ -17,4 +17,4 @@ The goal of this archive is to make it easy for learners to:
 
 ---
   
-📺 [Watch the full playlist on YouTube](https://www.youtube.com/playlist?list=YOUR_PLAYLIST_ID)
+📺 [Watch the full playlist on YouTube](https://www.youtube.com/playlist?list=PLnCIMg0vggz_Ppn5RIxt2uiRAfTQM8Uvu)
